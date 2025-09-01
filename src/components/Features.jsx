@@ -6,7 +6,7 @@ const Features = () => {
   return (
     <section className="text-white py-16">
       <div className="max-w-5xl mx-auto text-center p-4">
-        <h2 className="text-2xl md:text-3xl font-semibold mb-2">
+        <h2 className="text-3xl md:text-4xl font-semibold mb-2">
           Your Space, Your Flow
         </h2>
         <p className="text-gray-300 max-w-2xl mx-auto mb-12">

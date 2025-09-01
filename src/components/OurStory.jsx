@@ -5,7 +5,7 @@ const OurStory = () => {
   return (
     <section className="text-white px-6 py-16">
       <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-start">
-        <h2 className="text-4xl md:text-5xl font-bold flex items-center gap-3">
+        <h2 className="text-3xl md:text-4xl font-bold flex items-center gap-3">
           Our Story <FiArrowDownRight className="inline-block" />
         </h2>
 

@@ -20,7 +20,7 @@ const PricingSection = () => {
     <section className="text-white px-6 py-16">
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-5xl font-bold mb-6">
+          <h2 className="text-3xl md:text-4xl font-bold mb-6">
             Simple, Transparent Pricing
           </h2>
           <p className="text-xl text-gray-300 mb-12">
@@ -28,7 +28,7 @@ const PricingSection = () => {
             way you <br className="hidden md:block" /> work best.
           </p>
 
-          <div className="inline-flex bg-gray-800 rounded-full p-1 mb-16">
+          <div className="inline-flex bg-gray-800 rounded-full p-1 md:mb-16">
             <button
               onClick={() => setBillingCycle("monthly")}
               className={`px-8 py-3 rounded-2xl font-semibold transition-all duration-300 ${

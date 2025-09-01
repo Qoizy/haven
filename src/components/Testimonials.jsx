@@ -5,7 +5,7 @@ const Testimonials = () => {
     <section className="text-white px-6 py-10">
       <div className="max-w-5xl mx-auto flex flex-col lg:flex-row lg:items-start items-center gap-12">
         <div className="lg:w-1/2">
-          <h1 className="text-4xl font-bold mb-6">What Our Members Say</h1>
+          <h1 className="text-3xl md:text-4xl font-bold mb-6">What Our Members Say</h1>
           <p className="text-xl mb-8">
             Every detail of Haven is designed to help you work smarter, feel
             calmer, and get more done without distraction.
@@ -28,7 +28,7 @@ const Testimonials = () => {
             </p>
           </div>
 
-          <div className="bg-[#1a1a1a] p-8 rounded-lg border-l-4 border-[#b79259] mb-4 ml-12 max-w-md">
+          <div className="bg-[#1a1a1a] p-8 rounded-lg border-l-4 border-[#b79259] mb-4 md:ml-12 max-w-md">
             <h3 className="text-xl font-bold mb-4">
               Liam, K., Freelance Designer
             </h3>
@@ -40,7 +40,7 @@ const Testimonials = () => {
             </p>
           </div>
 
-          <div className="bg-[#1a1a1a] p-8 rounded-lg border-l-4 border-[#b79259] ml-6 max-w-md">
+          <div className="bg-[#1a1a1a] p-8 rounded-lg border-l-4 border-[#b79259] md:ml-6 max-w-md">
             <h3 className="text-xl font-bold mb-4">
               Oreoluwa, B., Content Writer
             </h3>
